@@ -1,0 +1,59 @@
+
+/* Contenedor centrado */
+.div-contenedor {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+select {
+    padding: 5px 10px;
+    font-size: 16px;
+    margin: 20px;
+}
+
+/* grid */
+.div-bicis {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 100px;
+}
+
+/* Tarjeta bici */
+.bici-card {
+    text-align: center;
+    transition: transform 0.2s;
+    border: 1px solid #eee;
+}
+
+.bici-card:hover {
+    transform: translateY(-5px); 
+}
+
+/* Fotos*/
+.bici-card img {
+    max-width: 100%;
+    height: auto;
+    max-height: 180px; 
+    margin-bottom: 15px;
+}
+
+/* Textos */
+.bici-card h3 {
+    font-size: 1.1em;
+    margin: 10px 0;
+    text-transform: uppercase;
+    color: #333;
+}
+
+.descripcion {
+    font-size: 1em;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.etiqueta {
+    color: #333;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.9em;
+}
